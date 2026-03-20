@@ -13,4 +13,17 @@
   .glass {
     @apply bg-white/70 backdrop-blur-lg border border-white/20 shadow-soft;
   }
+  
+  .animate-marquee {
+    animation: marquee var(--duration, 40s) linear infinite;
+  }
+  
+  .pause-on-hover:hover .animate-marquee {
+    animation-play-state: paused;
+  }
+
+  @keyframes marquee {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
 }

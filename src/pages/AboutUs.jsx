@@ -72,16 +72,16 @@ const AboutUs = () => {
   ];
 
   return (
-    <main className="flex flex-col min-h-screen w-full bg-[#f8fafc] pt-[120px] relative">
+    <main className="flex flex-col min-h-screen w-full bg-[#f8fafc] pt-16 md:pt-[120px] relative">
       
       {/* Hero Header */}
-      <section className="relative w-full bg-[#001736] py-20 px-6 md:px-12 flex flex-col items-center justify-center overflow-hidden text-center z-20">
+      <section className="relative w-full bg-[#001736] py-16 md:py-20 px-6 md:px-12 flex flex-col items-center justify-center overflow-hidden text-center z-20">
         <div className="max-w-4xl mx-auto relative z-10">
           <motion.h1 
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
-            className="text-4xl md:text-6xl font-black text-white tracking-tight uppercase"
+            className="text-3xl md:text-6xl font-black text-white tracking-tight uppercase"
           >
             About <span className="text-red-500 italic">IHRD CAS</span>
           </motion.h1>
@@ -89,7 +89,7 @@ const AboutUs = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.2 }}
-            className="mt-6 text-blue-200 text-lg md:text-xl font-medium max-w-2xl mx-auto"
+            className="mt-6 text-blue-200 text-base md:text-xl font-medium max-w-2xl mx-auto"
           >
             A legacy of excellence, empowering marginalized communities through modern education.
           </motion.p>
@@ -98,7 +98,7 @@ const AboutUs = () => {
       </section>
 
       {/* Advanced Floating Pill Sub-Navigation */}
-      <div className="sticky top-[64px] z-40 w-full transition-all duration-500 pointer-events-none">
+      <div className="sticky top-[56px] lg:top-[64px] z-40 w-full transition-all duration-500 pointer-events-none">
         <div className="w-full px-4 md:px-12 pointer-events-auto">
           <div className="bg-white/80 backdrop-blur-2xl border border-white/50 shadow-xl rounded-full p-2 relative flex items-center group">
             <nav className="flex items-center justify-center gap-1 w-full overflow-x-auto [&::-webkit-scrollbar]:hidden [-ms-overflow-style:'none'] [scrollbar-width:'none'] px-3 py-2 scroll-smooth" aria-label="About Us Navigation">

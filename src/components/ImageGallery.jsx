@@ -43,7 +43,7 @@ const MarqueeRow = ({ images, reverse = false, speed = 40 }) => {
         {[...images, ...images, ...images].map((src, idx) => (
           <div 
             key={idx} 
-            className="w-64 md:w-80 h-48 md:h-64 rounded-3xl overflow-hidden shrink-0 group shadow-md hover:shadow-2xl transition-all duration-500 relative"
+            className="w-48 md:w-80 h-36 md:h-64 rounded-2xl md:rounded-3xl overflow-hidden shrink-0 group shadow-md hover:shadow-2xl transition-all duration-500 relative"
           >
             <img 
               src={src} 
@@ -61,7 +61,7 @@ const MarqueeRow = ({ images, reverse = false, speed = 40 }) => {
 
 const ImageGallery = () => {
   return (
-    <section className="py-24 md:py-32 bg-white overflow-hidden" id="gallery">
+    <section className="py-16 md:py-32 bg-white overflow-hidden" id="gallery">
       <div className="max-w-7xl mx-auto px-6 mb-16 text-center">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -74,10 +74,10 @@ const ImageGallery = () => {
              <div className="w-2 h-1 bg-gray-300"></div>
              <div className="w-2 h-1 bg-gray-300"></div>
           </div>
-          <h2 className="text-3xl md:text-5xl font-black tracking-tighter text-[#001736] uppercase mb-4">
+          <h2 className="text-2xl md:text-5xl font-black tracking-tighter text-[#001736] uppercase mb-4">
             Vibrant <span className="text-transparent bg-clip-text bg-gradient-to-r from-red-600 to-red-400">Campus Life</span>
           </h2>
-          <p className="text-gray-500 text-lg md:text-xl font-medium max-w-2xl mx-auto">
+          <p className="text-gray-500 text-sm md:text-xl font-medium max-w-2xl mx-auto px-4 md:px-0">
             A glimpse into the life, culture, programs, and experiences that shape the students at CAS Cheemeni.
           </p>
         </motion.div>

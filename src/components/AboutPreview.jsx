@@ -17,7 +17,7 @@ const AboutPreview = ({ onLearnMore }) => {
   };
 
   return (
-    <section className="py-32 bg-[#f8fafc] overflow-hidden" id="about">
+    <section className="py-16 md:py-32 bg-[#f8fafc] overflow-hidden" id="about">
       <div className="max-w-7xl mx-auto px-6">
         <div className="flex flex-col lg:flex-row gap-20 items-center">
           
@@ -27,7 +27,7 @@ const AboutPreview = ({ onLearnMore }) => {
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 1, ease: [0.16, 1, 0.3, 1] }}
-            className="w-full lg:w-1/2 relative min-h-[500px] md:min-h-[600px] rounded-[2.5rem] overflow-hidden group shadow-2xl shadow-blue-900/10"
+            className="w-full lg:w-1/2 relative min-h-[300px] md:min-h-[600px] rounded-[2rem] md:rounded-[2.5rem] overflow-hidden group shadow-2xl shadow-blue-900/10"
           >
             <motion.img 
               whileHover={{ scale: 1.05 }}
@@ -43,14 +43,14 @@ const AboutPreview = ({ onLearnMore }) => {
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.5, duration: 0.6 }}
-              className="absolute bottom-10 left-10 z-30 flex items-center gap-6 bg-white/10 backdrop-blur-md p-6 rounded-2xl border border-white/20"
+              className="absolute bottom-6 left-6 md:bottom-10 md:left-10 z-30 flex items-center gap-4 md:gap-6 bg-white/10 backdrop-blur-md p-4 md:p-6 rounded-2xl border border-white/20"
             >
-              <div className="w-16 h-16 bg-red-600 rounded-full flex items-center justify-center text-white">
-                <FaAward className="w-7 h-7" />
+              <div className="w-12 h-12 md:w-16 md:h-16 bg-red-600 rounded-full flex items-center justify-center text-white shrink-0">
+                <FaAward className="w-5 h-5 md:w-7 md:h-7" />
               </div>
               <div>
-                <span className="text-4xl font-black text-white block tracking-tighter shadow-sm mb-1">20+</span>
-                <span className="text-xs font-bold tracking-widest uppercase text-blue-100">Years of Legacy</span>
+                <span className="text-2xl md:text-4xl font-black text-white block tracking-tighter shadow-sm mb-0.5 md:mb-1">20+</span>
+                <span className="text-[10px] md:text-xs font-bold tracking-widest uppercase text-blue-100">Years of Legacy</span>
               </div>
             </motion.div>
           </motion.div>
@@ -68,12 +68,12 @@ const AboutPreview = ({ onLearnMore }) => {
               <span className="text-red-600 uppercase tracking-[0.2em] text-sm font-black">Our Institution</span>
             </motion.div>
             
-            <motion.h2 variants={itemVariants} className="text-4xl md:text-6xl font-black tracking-tight text-[#001736] leading-[1.1] uppercase mb-8">
+            <motion.h2 variants={itemVariants} className="text-3xl md:text-6xl font-black tracking-tight text-[#001736] leading-[1.1] uppercase mb-6 md:mb-8">
               Focused on <br/>
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-red-600 to-red-400">Meaningful</span> Education
             </motion.h2>
             
-            <motion.p variants={itemVariants} className="text-gray-500 text-lg md:text-xl font-medium leading-relaxed mb-8">
+            <motion.p variants={itemVariants} className="text-gray-500 text-base md:text-xl font-medium leading-relaxed mb-8">
               Established in 2000, CAS Cheemeni is affiliated with the University of Kannur. We combine academic depth with practical exposure to prepare students for real-world challenges in highly collaborative spaces.
             </motion.p>
             

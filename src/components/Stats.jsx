@@ -32,7 +32,7 @@ const StatCard = ({ icon: Icon, value, suffix, label, index }) => {
         delay: index * 0.15,
         ease: [0.16, 1, 0.3, 1] 
       }}
-      className="group relative flex flex-col items-center p-12 bg-white border border-gray-100 rounded-[2.5rem] hover:border-red-100 hover:shadow-2xl transition-all duration-700 overflow-hidden"
+      className="group relative flex flex-col items-center p-8 md:p-12 bg-white border border-gray-100 rounded-[2rem] md:rounded-[2.5rem] hover:border-red-100 hover:shadow-2xl transition-all duration-700 overflow-hidden"
     >
       <div className="absolute -right-10 -top-10 w-40 h-40 bg-red-600/[0.03] rounded-full blur-[40px] group-hover:bg-red-600/10 transition-colors duration-700" />
       
@@ -45,7 +45,7 @@ const StatCard = ({ icon: Icon, value, suffix, label, index }) => {
       </motion.div>
       
       <div className="relative text-center">
-        <div className="text-5xl md:text-6xl font-black text-[#001736] tracking-tighter mb-4 flex justify-center items-center">
+        <div className="text-4xl md:text-6xl font-black text-[#001736] tracking-tighter mb-4 flex justify-center items-center">
           <AnimatedCounter end={value} />
           <span className="text-red-600">{suffix}</span>
         </div>
@@ -81,11 +81,11 @@ const Stats = () => {
   ];
 
   return (
-    <section className="relative py-24 md:py-32 overflow-hidden bg-white">
+    <section className="relative py-16 md:py-32 overflow-hidden bg-white">
       <div className="absolute top-0 left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-gray-200 to-transparent"></div>
 
       <div className="max-w-7xl mx-auto px-6 relative z-10">
-        <div className="text-center mb-16 md:mb-24">
+        <div className="text-center mb-12 md:mb-24">
           <motion.div
             initial={{ opacity: 0, scale: 0.9 }}
             whileInView={{ opacity: 1, scale: 1 }}
@@ -103,7 +103,7 @@ const Stats = () => {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-4xl md:text-6xl font-black text-[#001736] mb-6 tracking-tighter uppercase"
+            className="text-3xl md:text-6xl font-black text-[#001736] mb-6 tracking-tighter uppercase"
           >
             A Heritage of <span className="text-transparent bg-clip-text bg-gradient-to-r from-red-600 to-red-400">Excellence</span>
           </motion.h2>

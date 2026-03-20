@@ -28,10 +28,10 @@ const Admission = () => {
   ];
 
   return (
-    <div className="flex flex-col min-h-screen bg-white pt-[120px]">
+    <div className="flex flex-col min-h-screen bg-white pt-16 md:pt-[120px]">
       
       {/* Hero Header */}
-      <section className="relative w-full bg-[#001736] py-24 md:py-32 px-6 md:px-12 flex items-center justify-center overflow-hidden">
+      <section className="relative w-full bg-[#001736] py-16 md:py-32 px-6 md:px-12 flex items-center justify-center overflow-hidden">
         <div className="max-w-4xl mx-auto relative z-10 text-center">
           <motion.div 
             initial={{ opacity: 0, scale: 0.9 }}
@@ -45,7 +45,7 @@ const Admission = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.2 }}
-            className="text-4xl md:text-6xl lg:text-7xl font-black text-white tracking-tighter leading-none uppercase"
+            className="text-3xl md:text-6xl lg:text-7xl font-black text-white tracking-tighter leading-tight md:leading-none uppercase"
           >
             Shape Your <span className="text-red-600 italic">Future</span>
           </motion.h1>
@@ -98,7 +98,7 @@ const Admission = () => {
                  <h2 className="text-2xl font-black text-[#001736] uppercase tracking-tighter">Fee Structure</h2>
               </div>
               
-              <div className="bg-white rounded-2xl shadow-xl overflow-hidden border border-gray-100">
+              <div className="bg-white rounded-2xl shadow-xl overflow-x-auto border border-gray-100">
                  <table className="w-full text-left border-collapse">
                    <thead>
                      <tr className="bg-gray-50 border-b border-gray-100 text-xs uppercase tracking-widest text-[#001736] font-black">

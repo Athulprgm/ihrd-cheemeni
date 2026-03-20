@@ -104,32 +104,32 @@ const Navbar = ({ onNavigate, currentView }) => {
       <header 
         className={`transition-all duration-500 ease-in-out border-b w-full flex items-center ${
           scrolled 
-            ? "bg-white/90 backdrop-blur-xl border-gray-200/50 shadow-lg min-h-[64px] py-2" 
-            : "bg-white/95 backdrop-blur-md border-transparent shadow-sm min-h-[80px] py-2 md:py-3"
+            ? "bg-white/90 backdrop-blur-xl border-gray-200/50 shadow-lg min-h-[56px] lg:min-h-[64px] py-1.5 lg:py-2" 
+            : "bg-white/95 backdrop-blur-md border-transparent shadow-sm min-h-[70px] lg:min-h-[80px] py-2 lg:py-3"
         }`}
       >
         <div className="w-full px-[15px] flex items-center gap-6 lg:gap-12">
           
           {/* Logo Assembly */}
-          <div onClick={() => onNavigate('home')} className="flex items-center gap-3 md:gap-4 shrink-0 group cursor-pointer mr-auto lg:mr-0">
-            <div className={`flex items-center justify-center shrink-0 border border-gray-100 rounded-lg p-0.5 shadow-sm group-hover:shadow-md group-hover:border-red-500/30 transition-all bg-white overflow-hidden ${scrolled ? 'w-10 h-10' : 'w-12 h-12 md:w-14 md:h-14'}`}>
+          <div onClick={() => onNavigate('home')} className="flex items-center gap-2 md:gap-4 shrink-0 group cursor-pointer mr-auto lg:mr-0">
+            <div className={`flex items-center justify-center shrink-0 border border-gray-100 rounded-lg p-0.5 shadow-sm group-hover:shadow-md group-hover:border-red-500/30 transition-all bg-white overflow-hidden ${scrolled ? 'w-8 h-8 lg:w-10 lg:h-10' : 'w-10 h-10 md:w-14 md:h-14'}`}>
                <div className="w-full h-full bg-gradient-to-br from-blue-50 to-white flex flex-col items-center justify-center text-center rounded-[5px] border border-white">
-                 <span className={`font-black text-[#002b5e] tracking-tighter ${scrolled ? 'text-[9px] md:text-[10px]' : 'text-[10px] md:text-xs'}`}>CAS</span>
+                 <span className={`font-black text-[#002b5e] tracking-tighter ${scrolled ? 'text-[8px] lg:text-[10px]' : 'text-[9px] md:text-xs'}`}>CAS</span>
                </div>
             </div>
             <div className="flex flex-col justify-center shrink-0">
-              <h1 className={`font-black text-[#001736] tracking-tight transition-all duration-300 whitespace-nowrap leading-tight ${scrolled ? 'text-sm md:text-lg' : 'text-base md:text-2xl'}`}>
+              <h1 className={`font-black text-[#001736] tracking-tight transition-all duration-300 whitespace-nowrap leading-tight ${scrolled ? 'text-xs md:text-lg' : 'text-sm md:text-2xl'}`}>
                 IHRD CAS CHEEMENI
               </h1>
-              <div className="flex flex-col mt-[2px] md:mt-1">
-                <span className={`text-[8px] md:text-[10px] text-gray-500 font-bold tracking-[0.1em] uppercase leading-tight mb-1 transition-all whitespace-nowrap ${scrolled ? 'hidden lg:block' : 'block'}`}>
+              <div className="flex flex-col mt-[1px] md:mt-1">
+                <span className={`text-[7px] md:text-[10px] text-gray-500 font-bold tracking-[0.1em] uppercase leading-tight mb-0.5 md:mb-1 transition-all whitespace-nowrap ${scrolled ? 'hidden lg:block' : 'block'}`}>
                   P.O. Pettikundu (Cheemeni), Kasaragod
                 </span>
-                <div className={`flex flex-wrap gap-1.5 transition-all ${scrolled ? 'mt-0' : 'mt-0.5'}`}>
-                  <span className="text-[7px] md:text-[8px] text-[#002b5e] font-bold tracking-widest uppercase bg-blue-50/80 px-1.5 py-0.5 rounded-sm whitespace-nowrap">
+                <div className={`flex flex-wrap gap-1 md:gap-1.5 transition-all ${scrolled ? 'mt-0' : 'mt-0.5'}`}>
+                  <span className="text-[6px] md:text-[8px] text-[#002b5e] font-bold tracking-widest uppercase bg-blue-50/80 px-1 md:px-1.5 py-0.5 rounded-sm whitespace-nowrap">
                     Govt. of Kerala
                   </span>
-                  <span className="text-[7px] md:text-[8px] text-red-600 font-bold tracking-widest uppercase bg-red-50/80 px-1.5 py-0.5 rounded-sm whitespace-nowrap">
+                  <span className="text-[6px] md:text-[8px] text-red-600 font-bold tracking-widest uppercase bg-red-50/80 px-1 md:px-1.5 py-0.5 rounded-sm whitespace-nowrap">
                     Kannur Univ.
                   </span>
                 </div>

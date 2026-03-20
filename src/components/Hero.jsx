@@ -56,11 +56,11 @@ const Hero = ({ onNavigate }) => {
               <div className="h-[2px] w-16 bg-red-600"></div>
               <span className="text-white text-xs md:text-sm font-semibold tracking-[0.25em] uppercase">Govt. of Kerala Undertaking</span>
             </div>
-            <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-[1.05] tracking-tight drop-shadow-lg">
+            <h1 className="text-2xl md:text-6xl lg:text-7xl font-bold text-white mb-4 md:mb-6 leading-tight md:leading-[1.05] tracking-tight drop-shadow-lg uppercase">
               Shaping Tomorrow's <br/>
               <span className="text-red-500 drop-shadow-md">Tech & Business</span> Leaders
             </h1>
-            <p className="text-blue-50 text-lg md:text-xl font-light leading-relaxed max-w-2xl mb-12 border-l-2 border-white/30 pl-6 drop-shadow">
+            <p className="text-blue-50 text-sm md:text-xl font-light leading-relaxed max-w-2xl mb-8 md:mb-12 border-l-2 border-white/30 pl-4 md:pl-6 drop-shadow">
               Empowering students through cutting-edge education in IT and Commerce since 2000. Discover your potential at IHRD CAS Cheemeni.
             </p>
             <div className="flex flex-col sm:flex-row gap-5">
@@ -75,30 +75,70 @@ const Hero = ({ onNavigate }) => {
          </motion.div>
       </div>
 
-      {/* Top Red Banner - Dynamic News */}
       <div className="absolute top-0 right-0 z-20 w-full md:w-3/4 lg:w-[60%] bg-red-600 text-white py-3 px-6 shadow-xl rounded-bl-sm border-b-2 border-l-2 border-red-700/50">
-        <marquee className="text-xs md:text-sm font-bold tracking-widest uppercase flex items-center h-full">
-          UG/PG Admissions Open for the academic year 2026-2027. Apply now via Kannur University portal! &nbsp;&nbsp;&bull;&nbsp;&nbsp; New certification courses in IT and Commerce inaugurated.
-        </marquee>
+        <Marquee speed={25} className="text-xs md:text-sm font-bold tracking-widest uppercase flex items-center h-full">
+          <span className="flex items-center gap-12">
+            <span className="flex items-center gap-2">
+              <span className="bg-white text-red-600 px-1.5 py-0.5 rounded-sm text-[8px] leading-none">NEW</span>
+              UG/PG Admissions Open for 2026-2027. Apply via Kannur University portal!
+            </span>
+            <span>&bull;</span>
+            <span>New certification courses in IT and Commerce inaugurated.</span>
+            <span>&bull;</span>
+            <span className="flex items-center gap-2">
+              <span className="bg-white text-red-600 px-1.5 py-0.5 rounded-sm text-[8px] leading-none">IMPORTANT</span>
+              Exam registration for 2nd and 4th Semester UG ends this Friday.
+            </span>
+            <span>&bull;</span>
+          </span>
+        </Marquee>
       </div>
 
       {/* Announcements Marquee - Frosted Glass Bottom */}
-      <div className="absolute bottom-0 left-0 right-0 z-20 bg-[#001736]/90 backdrop-blur-md text-white flex items-stretch h-14 border-t border-white/10">
-        <div className="bg-red-600 text-white font-bold text-xs md:text-sm tracking-widest uppercase flex items-center justify-center px-6 md:px-12 shrink-0 shadow-2xl relative">
-          MORE NEWS
+      <div className="absolute bottom-0 left-0 right-0 z-20 bg-[#001736]/90 backdrop-blur-md text-white flex items-stretch h-10 md:h-14 border-t border-white/10">
+        <div className="bg-red-600 text-white font-bold text-[10px] md:text-sm tracking-widest uppercase flex items-center justify-center px-4 md:px-12 shrink-0 shadow-2xl relative">
+          <span className="hidden sm:inline">MORE NEWS</span>
+          <span className="inline sm:hidden text-[9px]">NEWS</span>
           {/* Arrow detail */}
-          <div className="absolute right-[-10px] top-1/2 transform -translate-y-1/2 w-0 h-0 border-y-[10px] border-y-transparent border-l-[10px] border-l-red-600"></div>
+          <div className="absolute right-[-8px] md:right-[-10px] top-1/2 transform -translate-y-1/2 w-0 h-0 border-y-[8px] md:border-y-[10px] border-y-transparent border-l-[8px] md:border-l-[10px] border-l-red-600"></div>
         </div>
         <div className="flex-grow flex items-center overflow-hidden h-full">
-           <marquee className="text-sm font-medium opacity-90 tracking-wide flex items-center gap-12" behavior="scroll" direction="left" scrollamount="6">
-             <span className="mx-8"><span className="text-red-500 mr-2">♦</span>IHRD CAS Cheemeni proudly launches new high-tech campus facilities.</span>
-             <span className="mx-8"><span className="text-red-500 mr-2">♦</span>First Semester Degree Examinations starting next month. Contact department for hall tickets.</span>
-             <span className="mx-8"><span className="text-red-500 mr-2">♦</span>College ranked top in annual University Arts & Sports fest.</span>
-           </marquee>
+           <Marquee speed={50} className="text-sm font-medium opacity-90 tracking-wide flex items-center h-full">
+             <div className="flex items-center">
+               <span className="mx-8"><span className="text-red-500 mr-2 italic font-bold">LATEST:</span>IHRD CAS Cheemeni proudly launches new high-tech campus facilities.</span>
+               <span className="mx-8"><span className="text-red-500 mr-2">♦</span>First Semester Degree Examinations starting next month. Contact department for hall tickets.</span>
+               <span className="mx-8"><span className="text-red-500 mr-2">♦</span>College ranked top in annual University Arts & Sports fest.</span>
+               <span className="mx-8"><span className="text-red-500 mr-2">♦</span>Placement drive by leading IT firms scheduled for next week. Register at placement cell.</span>
+             </div>
+           </Marquee>
         </div>
       </div>
       
     </section>
+  );
+};
+
+const Marquee = ({ children, speed = 40, className = "", fade = true }) => {
+  return (
+    <div className={`relative overflow-hidden whitespace-nowrap flex pause-on-hover ${className}`}>
+      {fade && (
+        <>
+          <div className="absolute inset-y-0 left-0 w-8 md:w-16 bg-gradient-to-r from-current to-transparent opacity-10 z-10 pointer-events-none"></div>
+          <div className="absolute inset-y-0 right-0 w-8 md:w-16 bg-gradient-to-l from-current to-transparent opacity-10 z-10 pointer-events-none"></div>
+        </>
+      )}
+      <div 
+        className="flex shrink-0 animate-marquee" 
+        style={{ "--duration": `${speed}s` }}
+      >
+        <div className="flex shrink-0 items-center">
+          {children}
+        </div>
+        <div className="flex shrink-0 items-center">
+          {children}
+        </div>
+      </div>
+    </div>
   );
 };
 
